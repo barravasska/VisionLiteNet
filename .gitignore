@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+*.pt
+*.onnx
+*.mp4
+*.avi
+
+datasets/
+results/
+runs/
+
+.vscode/
+.idea/
